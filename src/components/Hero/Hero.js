@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import './Hero.css';
 
 const Hero = () => {
@@ -7,7 +7,7 @@ const Hero = () => {
   const [loopNum, setLoopNum] = useState(0);
   const [typingSpeed, setTypingSpeed] = useState(150);
 
-  const words = ['Full Stack Developer', 'React.js Developer', 'Frontend Specialist', 'Web Developer'];
+  const words = useMemo(() => ['Full Stack Developer', 'React.js Developer', 'Frontend Specialist', 'Web Developer'], []);
 
   useEffect(() => {
     const handleType = () => {

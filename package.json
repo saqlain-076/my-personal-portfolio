@@ -1,6 +1,5 @@
 {
   "name": "react-portfolio",
-  "homepage": "https://saqlain-076.github.io/my-personal-portfolio",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -17,6 +16,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "build:vercel": "react-scripts build", 
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
