@@ -1,0 +1,189 @@
+.App {
+  transition: all 0.3s ease;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark-mode .bg-light {
+  background-color: #2d2d2d !important;
+}
+
+body.dark-mode .bg-white {
+  background-color: #2d2d2d !important;
+}
+
+body.dark-mode .text-dark {
+  color: #ffffff !important;
+}
+
+body.dark-mode .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .navbar {
+  background-color: rgba(26, 26, 26, 0.95) !important;
+}
+
+body.dark-mode .navbar-light .navbar-nav .nav-link {
+  color: #ffffff;
+}
+
+body.dark-mode .navbar-light .navbar-nav .nav-link:hover {
+  color: #007bff;
+}
+
+body.dark-mode .btn-outline-primary {
+  color: #ffffff;
+  border-color: #007bff;
+}
+
+body.dark-mode .btn-outline-primary:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+body.dark-mode .form-control {
+  background-color: #404040;
+  border-color: #555;
+  color: #ffffff;
+}
+
+body.dark-mode .form-control:focus {
+  background-color: #404040;
+  border-color: #007bff;
+  color: #ffffff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Section spacing */
+section {
+  padding: 80px 0;
+}
+
+/* Custom button styles */
+.btn-gradient {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+  color: white;
+  text-decoration: none;
+}
+
+/* Skill progress bars */
+.skill-progress {
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #e9ecef;
+  margin-top: 8px;
+}
+
+body.dark-mode .skill-progress {
+  background-color: #404040;
+}
+
+.skill-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  border-radius: 4px;
+  transition: width 1s ease-in-out;
+}
+
+/* Card hover effects */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Project card styles */
+.project-card {
+  overflow: hidden;
+  height: 100%;
+}
+
+.project-card img {
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: none;
+  border: 2px solid #007bff;
+  color: #007bff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Social links */
+.social-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+  
+  .display-4 {
+    font-size: 2.5rem;
+  }
+  
+  .lead {
+    font-size: 1.1rem;
+  }
+}

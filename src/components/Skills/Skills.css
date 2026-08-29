@@ -1,0 +1,199 @@
+.skill-item {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+body.dark-mode .skill-item {
+  background: rgba(45, 45, 45, 0.8);
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.skill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.skill-icon {
+  font-size: 2rem;
+  min-width: 40px;
+}
+
+.skill-name {
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+body.dark-mode .skill-name {
+  color: #fff;
+}
+
+.skill-percentage {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+body.dark-mode .skill-percentage {
+  color: #ccc;
+}
+
+.skill-progress {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+body.dark-mode .skill-progress {
+  background-color: #404040;
+}
+
+.skill-progress-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 1.5s ease-in-out;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+.tools-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.tool-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: rgba(0, 123, 255, 0.1);
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .tool-item {
+  background: rgba(0, 123, 255, 0.2);
+}
+
+.tool-item:hover {
+  background: rgba(0, 123, 255, 0.2);
+  transform: translateX(5px);
+}
+
+body.dark-mode .tool-item:hover {
+  background: rgba(0, 123, 255, 0.3);
+}
+
+.learning-path {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(0, 123, 255, 0.05));
+  padding: 1.5rem;
+  border-radius: 15px;
+  border: 1px solid rgba(0, 123, 255, 0.2);
+}
+
+body.dark-mode .learning-path {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.2), rgba(0, 123, 255, 0.1));
+  border-color: rgba(0, 123, 255, 0.3);
+}
+
+.learning-items {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.learning-item {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  color: #333;
+}
+
+body.dark-mode .learning-item {
+  color: #fff;
+}
+
+.skill-categories {
+  margin-top: 3rem;
+}
+
+.category-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem 1rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+body.dark-mode .category-card {
+  background: rgba(45, 45, 45, 0.9);
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.category-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: white;
+  font-size: 2rem;
+}
+
+.category-card h5 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+body.dark-mode .category-card h5 {
+  color: #fff;
+}
+
+.category-card p {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+body.dark-mode .category-card p {
+  color: #ccc;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .skill-item {
+    padding: 1rem;
+  }
+  
+  .skill-icon {
+    font-size: 1.5rem;
+  }
+  
+  .category-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .category-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+}

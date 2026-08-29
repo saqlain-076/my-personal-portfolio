@@ -1,0 +1,384 @@
+.timeline {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  background: linear-gradient(to bottom, #007bff, #0056b3);
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -1.5px;
+  border-radius: 2px;
+}
+
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+}
+
+.timeline-item.left {
+  left: 0;
+}
+
+.timeline-item.right {
+  left: 50%;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  right: -7.5px;
+  background-color: #007bff;
+  border: 3px solid #fff;
+  top: 20px;
+  border-radius: 50%;
+  z-index: 1;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.timeline-item.right::after {
+  left: -7.5px;
+}
+
+.timeline-content {
+  position: relative;
+}
+
+.timeline-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  top: 10px;
+  right: -60px;
+  z-index: 2;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.timeline-item.right .timeline-icon {
+  left: -60px;
+  right: auto;
+}
+
+.timeline-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .timeline-card {
+  background: #2d2d2d;
+  border-color: #404040;
+}
+
+.timeline-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.timeline-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.timeline-badge.education {
+  background: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.timeline-badge.experience {
+  background: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+}
+
+.timeline-badge.certification {
+  background: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+}
+
+.timeline-duration {
+  font-size: 0.875rem;
+  color: #666;
+  font-weight: 500;
+}
+
+body.dark-mode .timeline-duration {
+  color: #ccc;
+}
+
+.timeline-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+body.dark-mode .timeline-title {
+  color: #fff;
+}
+
+.timeline-subtitle {
+  color: #666;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+body.dark-mode .timeline-subtitle {
+  color: #ccc;
+}
+
+.timeline-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+body.dark-mode .timeline-description {
+  color: #ccc;
+}
+
+.timeline-status {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Sidebar Sections */
+.sidebar-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+body.dark-mode .sidebar-section {
+  background: #2d2d2d;
+}
+
+.sidebar-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+body.dark-mode .sidebar-title {
+  color: #fff;
+}
+
+/* Certifications */
+.certification-item {
+  padding: 1rem;
+  background: rgba(0, 123, 255, 0.05);
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border-left: 3px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .certification-item {
+  background: rgba(0, 123, 255, 0.1);
+}
+
+.certification-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.cert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.cert-name {
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+body.dark-mode .cert-name {
+  color: #fff;
+}
+
+.cert-date {
+  font-size: 0.875rem;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.cert-issuer {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+body.dark-mode .cert-issuer {
+  color: #ccc;
+}
+
+.cert-id {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+/* Achievements */
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 1rem;
+  background: rgba(255, 193, 7, 0.05);
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .achievement-item {
+  background: rgba(255, 193, 7, 0.1);
+}
+
+.achievement-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.2);
+}
+
+.achievement-icon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #ffc107, #ffb300);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.achievement-title {
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+  color: #333;
+}
+
+body.dark-mode .achievement-title {
+  color: #fff;
+}
+
+.achievement-desc {
+  font-size: 0.875rem;
+  color: #666;
+  margin: 0 0 0.25rem 0;
+  line-height: 1.4;
+}
+
+body.dark-mode .achievement-desc {
+  color: #ccc;
+}
+
+.achievement-year {
+  font-size: 0.8rem;
+  color: #ffc107;
+  font-weight: 500;
+}
+
+/* Learning Progress */
+.progress-item {
+  margin-bottom: 1rem;
+}
+
+.progress-item span {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+body.dark-mode .progress-item span {
+  color: #fff;
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: #e9ecef;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+body.dark-mode .progress-bar {
+  background-color: #404040;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  border-radius: 3px;
+  transition: width 1s ease-in-out;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .timeline::after {
+    left: 31px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+  
+  .timeline-item.left,
+  .timeline-item.right {
+    left: 0%;
+  }
+  
+  .timeline-item.left::after,
+  .timeline-item.right::after {
+    left: 23.5px;
+  }
+  
+  .timeline-icon {
+    left: 10px !important;
+    right: auto !important;
+  }
+  
+  .timeline-card {
+    padding: 1.5rem;
+  }
+  
+  .sidebar-section {
+    padding: 1rem;
+  }
+}
