@@ -1,109 +1,78 @@
 .skill-item {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.85);
   padding: 1.5rem;
   border-radius: 15px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.08);
   transition: all 0.3s ease;
   height: 100%;
+  border: 1px solid rgba(6, 182, 212, 0.1);
 }
 
 body.dark-mode .skill-item {
-  background: rgba(45, 45, 45, 0.8);
+  background: rgba(31, 41, 55, 0.8);
+  border: 1px solid rgba(6, 182, 212, 0.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
 .skill-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-}
-
-.skill-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.skill-icon {
-  font-size: 2rem;
-  min-width: 40px;
+  box-shadow: 0 12px 32px rgba(6, 182, 212, 0.2);
+  border-color: rgba(6, 182, 212, 0.3);
 }
 
 .skill-name {
   font-weight: 600;
   margin: 0;
-  color: #333;
+  color: #1f2937;
 }
 
 body.dark-mode .skill-name {
-  color: #fff;
-}
-
-.skill-percentage {
-  font-size: 0.9rem;
-  color: #666;
-  font-weight: 500;
-}
-
-body.dark-mode .skill-percentage {
-  color: #ccc;
-}
-
-.skill-progress {
-  height: 8px;
-  background-color: #e9ecef;
-  border-radius: 4px;
-  overflow: hidden;
-  margin-top: 0.5rem;
-}
-
-body.dark-mode .skill-progress {
-  background-color: #404040;
+  color: #f9fafb;
 }
 
 .skill-progress-bar {
   height: 100%;
   border-radius: 4px;
   transition: width 1.5s ease-in-out;
-  background: linear-gradient(90deg, #007bff, #0056b3);
-}
-
-.tools-grid {
-  display: grid;
-  gap: 0.75rem;
+  background: linear-gradient(90deg, #06b6d4, #0891b2);
 }
 
 .tool-item {
   display: flex;
   align-items: center;
   padding: 0.75rem 1rem;
-  background: rgba(0, 123, 255, 0.1);
+  background: rgba(6, 182, 212, 0.08);
   border-radius: 8px;
   font-weight: 500;
   transition: all 0.3s ease;
+  border: 1px solid rgba(6, 182, 212, 0.1);
 }
 
 body.dark-mode .tool-item {
-  background: rgba(0, 123, 255, 0.2);
+  background: rgba(6, 182, 212, 0.12);
+  border-color: rgba(6, 182, 212, 0.2);
 }
 
 .tool-item:hover {
-  background: rgba(0, 123, 255, 0.2);
+  background: rgba(6, 182, 212, 0.15);
   transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(6, 182, 212, 0.15);
 }
 
 body.dark-mode .tool-item:hover {
-  background: rgba(0, 123, 255, 0.3);
+  background: rgba(6, 182, 212, 0.2);
 }
 
 .learning-path {
-  background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(0, 123, 255, 0.05));
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(59, 130, 246, 0.05));
   padding: 1.5rem;
   border-radius: 15px;
-  border: 1px solid rgba(0, 123, 255, 0.2);
+  border: 1px solid rgba(6, 182, 212, 0.2);
 }
 
 body.dark-mode .learning-path {
-  background: linear-gradient(135deg, rgba(0, 123, 255, 0.2), rgba(0, 123, 255, 0.1));
-  border-color: rgba(0, 123, 255, 0.3);
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(59, 130, 246, 0.08));
+  border-color: rgba(6, 182, 212, 0.3);
 }
 
 .learning-items {
@@ -130,24 +99,28 @@ body.dark-mode .learning-item {
   background: rgba(255, 255, 255, 0.9);
   padding: 2rem 1rem;
   border-radius: 15px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.08);
   transition: all 0.3s ease;
   height: 100%;
+  border: 1px solid rgba(6, 182, 212, 0.1);
 }
 
 body.dark-mode .category-card {
-  background: rgba(45, 45, 45, 0.9);
+  background: rgba(31, 41, 55, 0.9);
+  border-color: rgba(6, 182, 212, 0.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
 .category-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 12px 32px rgba(6, 182, 212, 0.2);
+  border-color: rgba(6, 182, 212, 0.3);
 }
 
 .category-icon {
   width: 80px;
   height: 80px;
-  background: linear-gradient(135deg, #007bff, #0056b3);
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
   border-radius: 50%;
   display: flex;
   align-items: center;

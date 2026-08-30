@@ -1,12 +1,12 @@
 .footer {
-  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-  color: #ecf0f1;
+  background: linear-gradient(135deg, #0a0e27 0%, #111827 100%);
+  color: #f9fafb;
   position: relative;
   overflow: hidden;
 }
 
 body.dark-mode .footer {
-  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  background: linear-gradient(135deg, #0a0e27 0%, #111827 100%);
 }
 
 .footer-content {
@@ -17,7 +17,7 @@ body.dark-mode .footer {
 
 /* Brand Section */
 .footer-brand .brand-name {
-  color: #3498db;
+  color: #06b6d4;
   font-weight: 700;
   margin-bottom: 1rem;
   font-size: 1.5rem;
@@ -40,19 +40,19 @@ body.dark-mode .footer {
   justify-content: center;
   width: 40px;
   height: 40px;
-  background: rgba(52, 152, 219, 0.2);
-  border: 2px solid #3498db;
+  background: rgba(6, 182, 212, 0.15);
+  border: 2px solid #06b6d4;
   border-radius: 50%;
-  color: #3498db;
+  color: #06b6d4;
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
 .social-icon:hover {
-  background: #3498db;
+  background: #06b6d4;
   color: white;
   transform: translateY(-3px);
-  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.5);
 }
 
 /* Links Section */
@@ -78,14 +78,14 @@ body.dark-mode .footer {
 }
 
 .footer-link {
-  color: #bdc3c7;
+  color: #d1d5db;
   text-decoration: none;
   transition: all 0.3s ease;
   position: relative;
 }
 
 .footer-link:hover {
-  color: #3498db;
+  color: #06b6d4;
   padding-left: 10px;
 }
 
@@ -97,7 +97,7 @@ body.dark-mode .footer {
   transform: translateY(-50%);
   width: 0;
   height: 2px;
-  background: #3498db;
+  background: #06b6d4;
   transition: width 0.3s ease;
 }
 

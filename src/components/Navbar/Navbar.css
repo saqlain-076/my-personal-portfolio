@@ -1,32 +1,32 @@
 .navbar {
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.1);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   padding: 1rem 0;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(6, 182, 212, 0.08);
 }
 
 .navbar.navbar-scrolled {
-  background: rgba(255, 255, 255, 0.98);
+  background: rgba(255, 255, 255, 0.99);
   backdrop-filter: blur(25px);
   -webkit-backdrop-filter: blur(25px);
   padding: 0.75rem 0;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 32px rgba(6, 182, 212, 0.12);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.15);
 }
 
 body.dark-mode .navbar {
-  background: rgba(26, 26, 26, 0.95);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  background: rgba(15, 23, 42, 0.96);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
 
 body.dark-mode .navbar.navbar-scrolled {
-  background: rgba(26, 26, 26, 0.98);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  background: rgba(15, 23, 42, 0.98);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
 }
 
 /* Brand Styling */
@@ -48,20 +48,20 @@ body.dark-mode .navbar.navbar-scrolled {
 .brand-icon {
   width: 45px;
   height: 45px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
   border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
   font-size: 1.2rem;
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4);
   transition: all 0.3s ease;
 }
 
 .brand-icon:hover {
   transform: rotate(10deg) scale(1.05);
-  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 6px 20px rgba(6, 182, 212, 0.5);
 }
 
 .brand-text {
@@ -73,17 +73,17 @@ body.dark-mode .navbar.navbar-scrolled {
 .brand-name {
   font-size: 1.3rem;
   font-weight: 700;
-  color: #2d3748;
+  color: #1f2937;
   margin: 0;
 }
 
 body.dark-mode .brand-name {
-  color: #ffffff;
+  color: #f9fafb;
 }
 
 .brand-tagline {
   font-size: 0.85rem;
-  color: #667eea;
+  color: #06b6d4;
   font-weight: 500;
   margin: 0;
 }
@@ -118,7 +118,7 @@ body.dark-mode .nav-link {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
   opacity: 0;
   transition: opacity 0.3s ease;
   border-radius: 10px;
@@ -126,28 +126,28 @@ body.dark-mode .nav-link {
 
 .nav-link:hover:before,
 .nav-link.active:before {
-  opacity: 0.1;
+  opacity: 0.15;
 }
 
 body.dark-mode .nav-link:hover:before,
 body.dark-mode .nav-link.active:before {
-  opacity: 0.2;
+  opacity: 0.25;
 }
 
 .nav-link:hover {
-  color: #667eea !important;
+  color: #06b6d4 !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.25);
 }
 
 .nav-link.active {
-  color: #667eea !important;
-  background: rgba(102, 126, 234, 0.1);
-  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+  color: #06b6d4 !important;
+  background: rgba(6, 182, 212, 0.1);
+  box-shadow: 0 2px 8px rgba(6, 182, 212, 0.2);
 }
 
 body.dark-mode .nav-link.active {
-  background: rgba(102, 126, 234, 0.2);
+  background: rgba(6, 182, 212, 0.2);
 }
 
 .nav-icon {
@@ -238,7 +238,7 @@ body.dark-mode .theme-toggle-btn {
   top: 3px;
   width: 24px;
   height: 24px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
   border-radius: 50%;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   display: flex;
